@@ -19,7 +19,7 @@ app.use(express.urlencoded({ extended: true }));
 
 //CORS (Cross-Origin Resource Sharing)
 const corsOptions = {
-	origin: ['http://localhost:5173'],
+	origin: ['http://localhost:5173', 'https://movie-app-vue-sanjuan.vercel.app'],
 	credentials: true,
 	optionsSuccessStatus: 200
 };
